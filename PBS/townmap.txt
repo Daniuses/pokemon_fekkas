@@ -1,0 +1,37 @@
+[0]
+Name=
+Filename=mapRegion0.png
+Point=15,14,Castefa Town,,,,,
+Point=15,13,Castefa Town,,,,,
+Point=14,15,Club Náutico,,,,,
+Point=12,15,Paseo Marítimo,Club Náutico,,,,
+Point=9,15,Ciudad Ferry,Puerto Moreu,,,,
+Point=8,16,Puerto Moreu,,,,,
+Point=9,12,Ciudad Gonza,,,,,
+Point=11,13,Zona Universitaria,UPC,,,,
+Point=11,14,Zona Universitaria,UPC,,,,
+Point=13,14,Olla del Rei,Cueva Rave,,,,
+Point=13,12,Ciudad Empresarial,INOX Lab,,,,
+Point=16,11,Aduana,,,,,
+Point=20,11,Aduana,,,,,
+Point=23,10,Ciudad Elvis,,,,,
+Point=25,7,Pantano banana,,,,,
+Point=23,4,Ciudad Valen,,,,,
+Point=15,4,Pueblo cruce,,,,,
+Point=15,7,Ruchi''s Temple,Andrew,,,,
+Point=12,2,Pueblo nevado,,,,,
+Point=10,2,Ciudad Dani,Cueva Helada,,,,
+Point=10,6,Ciudad Edu,Playa Ushuaia,,,,
+Point=7,6,Estrecho de Gibraltar,,,,,
+Point=4,8,Ciudad de Wes,Desierto Sahara,,,,
+Point=3,9,Sahara,,,,,
+Point=2,9,Sahara,,,,,
+Point=1,8,Ascenso Victoria,,,,,
+Point=1,6,Palacio Victoria,,,,,
+Point=1,18,Isla de Maspalomas,,,,,
+Point=22,17,Volcán Plus,,,,,
+Point=24,16,Pueblo Magma,,,,,
+[1]
+Name=
+Filename=mapRegion1.png
+Point=13,16,Aquí,,,,,
