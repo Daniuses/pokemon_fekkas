@@ -11,11 +11,10 @@ WildBattleBGM=002-Battle02.mid
 [002]
 # Cueva Rave
 SnapEdges=true
-BattleBack=
+BattleBack=Cave
 MapPosition=0,13,14
 Outdoor=false
 ShowArea=true
-EscapePoint=79,6,7
 [003]
 # Diana II
 BattleBack=IndoorA
@@ -25,6 +24,7 @@ HealingSpot=2,8,8
 ShowArea=true
 [004]
 # HabitacionesD2
+BattleBack=IndoorB
 MapPosition=0,13,12
 ShowArea=false
 [005]
@@ -38,14 +38,17 @@ MapPosition=0,13,11
 [007]
 # Pizzeria La Casa Nostra
 MapSize=2,11
+BattleBack=IndoorB
 MapPosition=0,13,10
 Outdoor=true
 ShowArea=true
 [008]
 # Sede de TikTok
+BattleBack=IndoorA
 MapPosition=0,13,12
 [009]
 # Sede de Revolut
+BattleBack=IndoorB
 MapPosition=0,14,10
 HealingSpot=8,17,11
 [010]
@@ -55,12 +58,13 @@ MapPosition=0,13,10
 [011]
 # Botigues de Ferry
 SnapEdges=true
+BattleBack=Sand
 Bicycle=true
 MapPosition=0,14,10
 Outdoor=true
 ShowArea=true
 [012]
-# Faro ferry
+# El Faro
 SnapEdges=true
 Bicycle=true
 MapPosition=0,14,10
@@ -263,8 +267,9 @@ MapPosition=0,12,10
 MapPosition=1,13,16
 Outdoor=true
 [077]
-# Castefa Playa
+# Paseo Marítimo
 SnapEdges=true
+BattleBack=Sand
 Bicycle=true
 MapPosition=0,13,15
 Outdoor=true
@@ -272,12 +277,14 @@ ShowArea=true
 [078]
 # Ruta 1
 SnapEdges=true
+BattleBack=Grass
 MapPosition=0,13,13
 Outdoor=true
 ShowArea=true
 [079]
 # Olla del Rei
 SnapEdges=true
+BattleBack=Forest
 Weather=Rain,70
 MapPosition=0,13,14
 Outdoor=true
@@ -285,6 +292,7 @@ ShowArea=true
 [080]
 # Zona Universitaria
 SnapEdges=true
+BattleBack=Field
 MapPosition=0,11,13
 Outdoor=true
 ShowArea=true
@@ -295,6 +303,7 @@ Outdoor=false
 ShowArea=false
 [082]
 # Estación Castefa
+BattleBack=IndoorA
 Bicycle=false
 Outdoor=false
 ShowArea=true
@@ -306,14 +315,17 @@ BicycleAlways=false
 ShowArea=true
 [084]
 # Aulas 1
+BattleBack=IndoorA
 Bicycle=false
 Outdoor=false
 [085]
 # Auxiliares 1
+BattleBack=Library
 Bicycle=false
 Outdoor=false
 [086]
 # Aulas 2
+BattleBack=IndoorA
 Bicycle=false
 Outdoor=false
 [087]
@@ -322,6 +334,7 @@ Bicycle=false
 Outdoor=false
 [088]
 # Auxiliares 2
+BattleBack=IndoorA
 Bicycle=false
 Outdoor=false
 [090]
@@ -330,9 +343,13 @@ Bicycle=false
 Outdoor=false
 BicycleAlways=false
 ShowArea=true
+[091]
+# Dojo
+BattleBack=Dojo
 [094]
 # Ciudad Empresarial
 SnapEdges=true
+BattleBack=Field
 Bicycle=true
 MapPosition=0,13,12
 Outdoor=true

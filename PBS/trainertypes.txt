@@ -67,7 +67,7 @@
 65,LEADER_Blaine,Líder Gimnasio,100,gymleader,,,Male,,
 66,LEADER_Giovanni,Líder Gimnasio,100,gymleader,,,Male,,
 67,ELITEFOUR_Lorelei,Alto Mando,100,elite,,,Female,,
-68,ELITEFOUR_Bruno,Alto Mando,100,elite,,,Male,,
+68,MAICKOL,El ladrón,70,,,,Male,,
 69,FEKKA_GONZA,El Fekka,100,gymleader,,,Male,80,
 70,FEKKA_FERRAN,El Fekka,100,gymleader,,,Male,80,
 71,CHAMPION,Campeón,100,elite,,,Male,,
